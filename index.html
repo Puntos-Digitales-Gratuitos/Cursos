@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cursos presenciales gratuitos — Puntos Digitales Gratuitos</title>
+<style>
+:root{--bg:#eef3f9;--sheet:#f6f8fb;--card:#fff;--line:#d8e1ec;--ink:#1b2636;--mute:#51607a;--navy:#0b3b75;--blue:#1557a8;--green:#0f8a65;--amber:#b45f12;--btn:#0b3b75;--btnink:#fff;--chip:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d141f;--sheet:#121b29;--card:#192437;--line:#2a3951;--ink:#e6edf7;--mute:#9db0cc;--navy:#8fb8f0;--blue:#7fb0f2;--green:#3fcf9f;--amber:#f0a45a;--btn:#8fb8f0;--btnink:#0b1a30;--chip:#192437;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d141f;--sheet:#121b29;--card:#192437;--line:#2a3951;--ink:#e6edf7;--mute:#9db0cc;--navy:#8fb8f0;--blue:#7fb0f2;--green:#3fcf9f;--amber:#f0a45a;--btn:#8fb8f0;--btnink:#0b1a30;--chip:#192437;color-scheme:dark}
+html{height:auto}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center;padding:.7rem 1rem;background:var(--sheet);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.grp{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.grp b{font-size:.8rem;color:var(--mute);font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.seg button{border:0;background:var(--chip);color:var(--ink);padding:.4rem .75rem;font:inherit;font-size:.82rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--btn);color:var(--btnink);font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sheet{max-width:1040px;margin:1.2rem auto 2.5rem;background:var(--sheet);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+header{background:linear-gradient(120deg,#0b3b75,#1557a8);color:#fff;padding:1.8rem 1.6rem 1.4rem;border-bottom:5px solid #f59e0b}
+header h1{margin:0 0 .3rem;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;letter-spacing:-.01em}
+header p{margin:0;max-width:60ch;color:#d6e6fb}
+header .org{font-size:.85rem;margin-bottom:.6rem;color:#b9d3f5}
+header .facts{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+header .facts span{background:rgba(255,255,255,.14);border-radius:999px;padding:.2rem .8rem;font-size:.82rem}
+.extcursos{margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:.7rem}
+.extcursos a{display:inline-block;padding:.65rem 1.3rem;border-radius:8px;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;border:1px solid rgba(255,255,255,.5)}
+.extcursos a:hover{opacity:.9}
+.extcursos .claro{background:#da291c}
+.extcursos .cisco{background:#0277a8}
+.extcursos .prompters{background:#6d28d9}
+.extcursos a:focus-visible{outline-color:#fff}
+main{padding:1.4rem 1.4rem .6rem}
+section{margin-bottom:2rem}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:.6rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;margin-bottom:1rem;border-left:6px solid var(--ac);padding-left:.8rem}
+.sh h2{margin:0;font-size:1.05rem;color:var(--navy)}
+.sh p{margin:.1rem 0 0;font-size:.85rem;color:var(--mute)}
+.cnt{font-size:.8rem;color:var(--mute);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;overflow:hidden;break-inside:avoid}
+.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;color:#fff;background:var(--ac);border-bottom:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.03)}
+.thumb .n{position:absolute;top:.55rem;left:.65rem;font-size:.74rem;font-weight:600;z-index:2;background:rgba(11,26,48,.68);backdrop-filter:blur(4px);border-radius:999px;padding:.15rem .6rem}
+.thumb .age{position:absolute;top:.55rem;right:.65rem;z-index:2;background:var(--ac);box-shadow:0 2px 6px rgba(0,0,0,.22);border-radius:999px;padding:.15rem .65rem;font-size:.76rem;font-weight:700}
+.body{padding:.9rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
+.body h3{margin:0;font-size:1rem;line-height:1.3;color:var(--navy)}
+.body p{margin:0;font-size:.86rem;color:var(--mute);flex:1}
+.extra{font-size:.74rem;color:var(--amber);font-weight:600}
+.btn{display:inline-block;text-align:center;background:var(--btn);color:var(--btnink);text-decoration:none;border-radius:8px;padding:.5rem .8rem;font-size:.85rem;font-weight:600;margin-top:.2rem}
+.btn:hover{opacity:.9}
+footer{background:var(--card);border-top:2px solid var(--line);padding:1.2rem 1.6rem;font-size:.88rem;color:var(--mute)}
+footer strong{color:var(--navy)}
+@media print{
+@page{size:A4 portrait;margin:10mm}
+body{background:#fff}
+.bar{display:none}
+.sheet{margin:0;border:0;border-radius:0;max-width:none}
+.grid{grid-template-columns:repeat(3,1fr);gap:.6rem}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sh{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="grp"><b>Lista</b><div class="seg" id="segList">
+    <button data-v="all" aria-pressed="true">18 cursos (completo)</button>
+    <button data-v="gestor" aria-pressed="false">16 cursos (lista oficial del Gestor)</button></div></div>
+  <div class="grp"><b>Público</b><div class="seg" id="segAge">
+    <button data-v="all" aria-pressed="true">Todos</button>
+    <button data-v="kids" aria-pressed="false">Niñez y juventud</button>
+    <button data-v="adults" aria-pressed="false">Jóvenes y adultos</button></div></div>
+</div>
+
+<div class="sheet">
+<header>
+  <div class="org">Puntos Digitales Gratuitos, Ministerio de Infraestructura y Tecnología (MIT) y CNT EP</div>
+  <h1>Oferta de cursos presenciales gratuitos</h1>
+  <p>Capacitación tecnológica con certificado oficial al aprobar. Cada curso tiene su material en Drive.</p>
+  <div class="facts"><span>100% gratuitos</span><span>Certificado al aprobar</span><span id="count">18 cursos</span></div>
+  <!-- BOTONES CLARO Y CISCO: cambia cada # por el enlace del curso -->
+  <div class="extcursos">
+    <a class="claro" href="https://aprendeconclaro.claro.com.ec/educacion-academica/" target="_blank" rel="noopener noreferrer">Curso de CLARO</a>
+    <a class="cisco" href="https://www.solytech.info/cursosgratis" target="_blank" rel="noopener noreferrer">Curso de CISCO</a>
+    <a class="prompters" href="https://dub.ai/en/omp/" target="_blank" rel="noopener noreferrer">ONE MILLION PROMPTERS</a>
+  </div>
+</header>
+<main id="out"></main>
+<footer>
+  <strong>Cómo inscribirse:</strong> de forma presencial en tu Punto Digital Gratuito, con cédula de identidad. Más información en <strong>puntosdigitalesgratuitos.mit.gob.ec</strong>.
+</footer>
+</div>
+
+<script>
+/* ============================================================
+   ENLACES DE DRIVE: pega entre las comillas el enlace de cada curso.
+   Si una línea queda vacía (''), ese curso no muestra botón.
+   ============================================================ */
+const DRIVE = {
+  1:  'https://drive.google.com/file/d/1PDgAxBm2J9mgexFlSQW-eqKBEPIARj4v/view?usp=drive_link', /* TICs para Niñ@s */
+  2:  'https://drive.google.com/file/d/1uz7r3PIuiGKQrdKNJdJdTVW8CJ8h-JRN/view?usp=drive_link', /* Curso Básico de Robótica */
+  3:  'https://drive.google.com/drive/folders/15vKI9_1rVsucexl04XhYNRZb7E-qEi1n?usp=drive_link', /* Programa CreaTIC */
+  4:  'https://drive.google.com/file/d/1kjluQjaLVFkz2SPZ3YzC2tWXZAMw0tnN/view?usp=drive_link', /* Cuentos Digitales y Animación Básica */
+  5:  'https://drive.google.com/file/d/1O_lTUt056QgM74r2QPUHAgLnQR4DjdXR/view?usp=drive_link', /* Diseño Gráfico para Principiantes */
+  6:  'https://drive.google.com/file/d/1mbeg2Wxum7CPPQ2OwwVoyVi7RKLIxtG3/view?usp=drive_link', /* Redes Sociales */
+  7:  'https://drive.google.com/file/d/1ph5zj0Hm_3gXutUawL11nKdS1uxDxG6s/view?usp=drive_link', /* Herramientas TIC */
+  8:  'https://drive.google.com/file/d/1gYcSOLFX1s1k4WzT2ZQdATDm7II8N04L/view?usp=drive_link', /* Gobierno Electrónico */
+  9:  'https://drive.google.com/file/d/1nM8n34fsChndajmOXA7lpqjZ1EM30TAg/view?usp=drive_link', /* Ensamblaje y Mantenimiento de Computadoras */
+  10: 'https://drive.google.com/file/d/1ykZOuqrSV38JU9le5EGBGllG3SnbpzyR/view?usp=drive_link', /* Páginas Web Comunitarias */
+  11: 'https://drive.google.com/file/d/1nYlXvMFRr0UWTBqK1flZA1ptkVr_I1QD/view?usp=drive_link', /* Formador de Formadores */
+  12: 'https://drive.google.com/file/d/1d9F6sMv1tF7BP9FMHklVWbjnxApxKnhL/view?usp=drive_link', /* Atención al Cliente */
+  13: 'https://drive.google.com/file/d/1pyjby4QKoWEsa5Arnp-QgnOy4vXNaf0w/view?usp=drive_link', /* TIC Emprendimiento */
+  14: 'https://drive.google.com/file/d/1tTd-9JUEfkdkEm_81-InJR7FfXkrBv6I/view?usp=drive_link', /* Microempresario Digital */
+  15: 'https://drive.google.com/file/d/1WndiB_TjnuBOqKpJlaapcAb_JykJ4Yad/view?usp=drive_link', /* TIC Negocios MIPYMES */
+  16: 'https://drive.google.com/drive/folders/1sJ3C2ACb5J42c3nwZrhLC6Ycr2VwDC0A?usp=drive_link', /* TIC Artesanos */
+  17: 'https://drive.google.com/file/d/1HkhLJiRSWo_LXOYkywlGS8mzU-MsVy3T/view?usp=drive_link', /* TIC Agricultura */
+  18: 'https://drive.google.com/file/d/1FbgYTcx58LohAIiNxTgr2KLmWFub61Y6/view?usp=drive_link'  /* TIC Turismo */
+};
+
+/* Fotografías temáticas para cada uno de los 18 cursos */
+const IMAGES = {
+  1:  ['https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=TICs+para+Nin@s'],
+  2:  ['https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Robotica+Basica'],
+  3:  ['https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Programa+CreaTIC'],
+  4:  ['https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Cuentos+Digitales'],
+  5:  ['https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Diseno+Grafico'],
+  6:  ['https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Redes+Sociales'],
+  7:  ['https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Herramientas+TIC'],
+  8:  ['https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Gobierno+Electronico'],
+  9:  ['https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Ensamblaje+PC'],
+  10: ['https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Paginas+Web'],
+  11: ['https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Formador+de+Formadores'],
+  12: ['https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Atencion+al+Cliente'],
+  13: ['https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Emprendimiento'],
+  14: ['https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=Microempresario+Digital'],
+  15: ['https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+MIPYMES'],
+  16: ['https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Artesanos'],
+  17: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Agricultura'],
+  18: ['https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Turismo']
+};
+
+const SECTIONS = [
+ {t:'Sección 1: Niñas, niños y creatividad digital', s:'Alfabetización temprana, robótica, expresión creativa y uso seguro de redes', ac:'#0f8a65', c:[
+  [1,'TICs para Niñ@s','+5 años',1,1,'Promueve un uso responsable y seguro de las TIC para niñas y niños a través de propuestas divertidas y didácticas.'],
+  [2,'Curso Básico de Robótica','+8 años',1,1,'Introduce a las niñas y niños en el uso de la robótica y la electrónica, acercándolos al desarrollo de pequeños proyectos.'],
+  [3,'Programa CreaTIC','+8 años',1,1,'Desarrolla capacidades y habilidades en el uso de las TIC en niñas y niños para que desarrollen su potencial y mejoren su calidad de vida.'],
+  [4,'Creación de Cuentos Digitales y Animación Básica','+8 años',1,0,'Enfoque en storytelling y uso de herramientas para crear historias digitales o animaciones simples, fomentando la creatividad y narración.'],
+  [5,'Habilidades de Diseño Gráfico para Principiantes','+12 años',1,0,'Introducción al diseño gráfico básico con aplicaciones gratuitas, enseñando a crear gráficos simples y atractivos para proyectos escolares o iniciativas locales.'],
+  [6,'Redes Sociales','+8 años',1,1,'Orienta, guía y promueve el uso eficiente de las TIC, contribuyendo a una cultura de responsabilidad digital en redes sociales.']]},
+ {t:'Sección 2: Habilidades digitales y tecnología', s:'Alfabetización digital, gobierno electrónico, mantenimiento técnico y desarrollo web', ac:'#1557a8', c:[
+  [7,'Herramientas TIC','+16 años',0,1,'Impulsa las TIC para alfabetizar digitalmente con capacidades y habilidades de desarrollo a la ciudadanía.'],
+  [8,'Herramientas de Gobierno Electrónico','+16 años',0,1,'Fomenta la interacción entre la ciudadanía y el Estado mediante el uso práctico de trámites y plataformas de gobierno electrónico.'],
+  [9,'Ensamblaje y Mantenimiento de Computadoras','+16 años',0,1,'Desarrolla habilidades y conocimientos sobre los componentes de las computadoras, así como su ensamblaje y mantenimiento preventivo.'],
+  [10,'Diseño de Páginas Web Comunitarias','+16 años',0,1,'Desarrolla conocimientos prácticos sobre el diseño, edición y creación de páginas web para proyectos comunitarios.'],
+  [11,'Formador de Formadores','+18 años',0,1,'Impulsa el uso adecuado de las TIC para alfabetizar y desarrollar las capacidades y habilidades digitales de la población.'],
+  [12,'Atención al Cliente','+16 años',0,1,'Da a conocer los protocolos correctos de atención al cliente en sus diferentes modalidades presenciales y digitales.']]},
+ {t:'Sección 3: Emprendimiento y sectores productivos', s:'Impulso digital para emprendedores, MIPYMES, artesanos, agricultura y turismo local', ac:'#b45f12', c:[
+  [13,'TIC Emprendimiento','+16 años',0,1,'Contribuye a dinamizar la economía de las comunidades y organizaciones sociales a través del emprendimiento digital.'],
+  [14,'Microempresario Digital','+16 años',0,1,'Fortalece los mecanismos y herramientas digitales para incorporar nuevas ideas en la matriz productiva del país.'],
+  [15,'TIC Negocios MIPYMES','+18 años',0,1,'Potencia la productividad de las micro, pequeñas y medianas empresas mediante competencias de gestión y promoción digital.'],
+  [16,'TIC Artesanos','+16 años',0,1,'Potencia la productividad y fortalece el sector artesanal mediante el uso eficiente de herramientas digitales y promoción en línea.'],
+  [17,'TIC Agricultura','+16 años',0,1,'Fortalece la productividad agropecuaria en la ciudadanía a través del uso eficiente de las TIC y recursos digitales para el campo.'],
+  [18,'TIC Turismo','+16 años',0,1,'Fomenta el uso adecuado y responsable de la información y promoción turística mediante herramientas digitales.']]}
+];
+
+const st={list:'all',age:'all'};
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function render(){
+  let total=0,h='';
+  SECTIONS.forEach(sec=>{
+    const cs=sec.c.filter(c=>!(st.list==='gestor'&&!c[4])&&!(st.age==='kids'&&!c[3])&&!(st.age==='adults'&&c[3]));
+    if(!cs.length)return; total+=cs.length;
+    h+='<section style="--ac:'+sec.ac+'"><div class="sh"><div><h2>'+esc(sec.t)+'</h2><p>'+esc(sec.s)+'</p></div><span class="cnt">'+cs.length+(cs.length===1?' curso':' cursos')+'</span></div><div class="grid">'+
+    cs.map(c=>{
+      const u=(DRIVE[c[0]]||'').trim();
+      const [imgUrl, fallbackUrl] = IMAGES[c[0]];
+      return '<article class="card"><div class="thumb"><span class="n">Curso '+c[0]+'</span><span class="age">'+esc(c[2])+'</span><img src="'+esc(imgUrl)+'" alt="'+esc(c[1])+'" loading="lazy" onerror="this.onerror=null;this.src=\''+esc(fallbackUrl)+'\';"></div><div class="body"><h3>'+esc(c[1])+'</h3>'+(c[4]?'':'<span class="extra">Curso adicional (fuera de la lista del Gestor)</span>')+'<p>'+esc(c[5])+'</p>'+(u?'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>':'')+'</div></article>';
+    }).join('')+'</div></section>';
+  });
+  document.getElementById('out').innerHTML=h||'<p>No hay cursos con este filtro. Cambia la lista o el público.</p>';
+  document.getElementById('count').textContent=total+(total===1?' curso':' cursos');
+}
+function wire(id,key){
+  const seg=document.getElementById(id);
+  seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+    st[key]=b.dataset.v;seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
+}
+wire('segList','list');wire('segAge','age');render();
+</script>
+</body>
+</html>
