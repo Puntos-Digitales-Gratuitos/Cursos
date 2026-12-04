@@ -2,196 +2,1047 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cursos presenciales gratuitos — Puntos Digitales Gratuitos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cursos Presenciales Gratuitos — Puntos Digitales Gratuitos</title>
+<meta name="description" content="Cursos presenciales gratuitos con certificado en los Puntos Digitales Gratuitos.">
 <style>
-:root{--bg:#eef3f9;--sheet:#f6f8fb;--card:#fff;--line:#d8e1ec;--ink:#1b2636;--mute:#51607a;--navy:#0b3b75;--blue:#1557a8;--green:#0f8a65;--amber:#b45f12;--btn:#0b3b75;--btnink:#fff;--chip:#fff;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d141f;--sheet:#121b29;--card:#192437;--line:#2a3951;--ink:#e6edf7;--mute:#9db0cc;--navy:#8fb8f0;--blue:#7fb0f2;--green:#3fcf9f;--amber:#f0a45a;--btn:#8fb8f0;--btnink:#0b1a30;--chip:#192437;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d141f;--sheet:#121b29;--card:#192437;--line:#2a3951;--ink:#e6edf7;--mute:#9db0cc;--navy:#8fb8f0;--blue:#7fb0f2;--green:#3fcf9f;--amber:#f0a45a;--btn:#8fb8f0;--btnink:#0b1a30;--chip:#192437;color-scheme:dark}
-html{height:auto}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-.bar{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center;padding:.7rem 1rem;background:var(--sheet);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
-.grp{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
-.grp b{font-size:.8rem;color:var(--mute);font-weight:600}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden}
-.seg button{border:0;background:var(--chip);color:var(--ink);padding:.4rem .75rem;font:inherit;font-size:.82rem;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--btn);color:var(--btnink);font-weight:600}
-button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.sheet{max-width:1040px;margin:1.2rem auto 2.5rem;background:var(--sheet);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-header{background:linear-gradient(120deg,#0b3b75,#1557a8);color:#fff;padding:1.8rem 1.6rem 1.4rem;border-bottom:5px solid #f59e0b}
-header h1{margin:0 0 .3rem;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;letter-spacing:-.01em}
-header p{margin:0;max-width:60ch;color:#d6e6fb}
-header .org{font-size:.85rem;margin-bottom:.6rem;color:#b9d3f5}
-header .facts{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
-header .facts span{background:rgba(255,255,255,.14);border-radius:999px;padding:.2rem .8rem;font-size:.82rem}
-.extcursos{margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:.7rem}
-.extcursos a{display:inline-block;padding:.65rem 1.3rem;border-radius:8px;color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;border:1px solid rgba(255,255,255,.5)}
-.extcursos a:hover{opacity:.9}
-.extcursos .claro{background:#da291c}
-.extcursos .cisco{background:#0277a8}
-.extcursos .prompters{background:#6d28d9}
-.extcursos a:focus-visible{outline-color:#fff}
-main{padding:1.4rem 1.4rem .6rem}
-section{margin-bottom:2rem}
-.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:.6rem;border-bottom:2px solid var(--line);padding-bottom:.6rem;margin-bottom:1rem;border-left:6px solid var(--ac);padding-left:.8rem}
-.sh h2{margin:0;font-size:1.05rem;color:var(--navy)}
-.sh p{margin:.1rem 0 0;font-size:.85rem;color:var(--mute)}
-.cnt{font-size:.8rem;color:var(--mute);white-space:nowrap}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;overflow:hidden;break-inside:avoid}
-.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;color:#fff;background:var(--ac);border-bottom:1px solid var(--line)}
-.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.card:hover .thumb img{transform:scale(1.03)}
-.thumb .n{position:absolute;top:.55rem;left:.65rem;font-size:.74rem;font-weight:600;z-index:2;background:rgba(11,26,48,.68);backdrop-filter:blur(4px);border-radius:999px;padding:.15rem .6rem}
-.thumb .age{position:absolute;top:.55rem;right:.65rem;z-index:2;background:var(--ac);box-shadow:0 2px 6px rgba(0,0,0,.22);border-radius:999px;padding:.15rem .65rem;font-size:.76rem;font-weight:700}
-.body{padding:.9rem;display:flex;flex-direction:column;flex:1;gap:.5rem}
-.body h3{margin:0;font-size:1rem;line-height:1.3;color:var(--navy)}
-.body p{margin:0;font-size:.86rem;color:var(--mute);flex:1}
-.extra{font-size:.74rem;color:var(--amber);font-weight:600}
-.btn{display:inline-block;text-align:center;background:var(--btn);color:var(--btnink);text-decoration:none;border-radius:8px;padding:.5rem .8rem;font-size:.85rem;font-weight:600;margin-top:.2rem}
-.btn:hover{opacity:.9}
-footer{background:var(--card);border-top:2px solid var(--line);padding:1.2rem 1.6rem;font-size:.88rem;color:var(--mute)}
-footer strong{color:var(--navy)}
-@media print{
-@page{size:A4 portrait;margin:10mm}
-body{background:#fff}
-.bar{display:none}
-.sheet{margin:0;border:0;border-radius:0;max-width:none}
-.grid{grid-template-columns:repeat(3,1fr);gap:.6rem}
-*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.sh{break-after:avoid}
-}
+  :root {
+    --bg: #eef3f9;
+    --sheet: #f8fafd;
+    --card: #ffffff;
+    --line: #d6e0ec;
+    --ink: #182334;
+    --mute: #4f607a;
+    --navy: #0b3b75;
+    --blue: #1557a8;
+    --green: #0f8a65;
+    --amber: #b45f12;
+    --btn: #0b3b75;
+    --btnink: #ffffff;
+    --chip: #ffffff;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0c131d;
+      --sheet: #121c2b;
+      --card: #182438;
+      --line: #293952;
+      --ink: #e8eff8;
+      --mute: #9eb0cb;
+      --navy: #8fb8f0;
+      --blue: #7fb0f2;
+      --green: #3fcf9f;
+      --amber: #f0a45a;
+      --btn: #2563eb;
+      --btnink: #ffffff;
+      --chip: #182438;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  /* Barra superior de controles */
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem 1.1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.1rem;
+    background: var(--card);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 2px 10px rgba(11, 59, 117, 0.06);
+  }
+
+  .bar-filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; }
+  .grp { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+
+  .grp b {
+    font-size: 0.78rem;
+    color: var(--mute);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    overflow: hidden;
+    background: var(--chip);
+  }
+
+  .seg button {
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    padding: 0.42rem 0.75rem;
+    font: inherit;
+    font-size: 0.81rem;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .seg button:hover { background: rgba(21, 87, 168, 0.08); }
+  .seg button[aria-pressed="true"] { background: var(--btn); color: var(--btnink); font-weight: 600; }
+  .bar-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+
+  .action-btn {
+    border: 0;
+    background: var(--green);
+    color: #ffffff;
+    padding: 0.48rem 0.95rem;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: opacity 0.15s ease, transform 0.1s ease;
+  }
+
+  .action-btn.secondary { background: var(--navy); }
+  .action-btn:hover { opacity: 0.92; }
+  .action-btn:active { transform: scale(0.98); }
+  .action-btn:disabled { opacity: 0.65; cursor: wait; }
+
+  .pdf-tip {
+    background: #fef3c7;
+    color: #78350f;
+    border-bottom: 1px solid #fcd34d;
+    padding: 0.65rem 1.1rem;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+
+  .pdf-tip[hidden] { display: none; }
+
+  .pdf-tip button {
+    border: 1px solid #d97706;
+    background: #fffbeb;
+    color: #78350f;
+    border-radius: 6px;
+    padding: 0.25rem 0.65rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  /* Contenedor principal de hoja */
+  .sheet {
+    max-width: 1080px;
+    margin: 1.25rem auto 2.5rem;
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(11, 59, 117, 0.08);
+  }
+
+  /* Franja superior institucional con logos */
+  .inst-strip {
+    background: #ffffff;
+    color: #182334;
+    padding: 0.85rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .inst-logos {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem 2rem;
+  }
+
+  .official-logo { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .official-logo svg { display: block; max-width: 100%; height: auto; }
+
+  /* Encabezado principal */
+  header {
+    background: linear-gradient(125deg, #092c5a 0%, #0b3b75 50%, #1557a8 100%);
+    color: #ffffff;
+    padding: 1.65rem 1.6rem 1.5rem;
+    border-bottom: 5px solid #f59e0b;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+  }
+
+  .head-text { flex: 1 1 540px; }
+
+  header .org {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    margin-bottom: 0.45rem;
+    color: #fde68a;
+  }
+
+  header h1 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(1.5rem, 3.6vw, 2.15rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  header p { margin: 0; max-width: 62ch; color: #dbeafe; font-size: 0.93rem; }
+  header .facts { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+  header .facts span {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    padding: 0.24rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  /* Botones CLARO, CISCO y ONE MILLION PROMPTERS */
+  .extcursos { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.7rem; }
+
+  .extcursos a {
+    display: inline-block;
+    padding: 0.65rem 1.3rem;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  .extcursos a:hover { opacity: 0.9; }
+  .extcursos .claro { background: #da291c; }
+  .extcursos .cisco { background: #0277a8; }
+  .extcursos .prompters { background: #6d28d9; }
+
+  /* Contenido y cuadrícula de 3 cursos por fila */
+  main { padding: 1.5rem 1.5rem 0.75rem; }
+  section { margin-bottom: 2.1rem; }
+
+  .sh {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 0.6rem;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 0.6rem;
+    margin-bottom: 1.1rem;
+    border-left: 6px solid var(--ac);
+    padding-left: 0.85rem;
+  }
+
+  .sh h2 { margin: 0; font-size: 1.08rem; color: var(--navy); }
+  .sh p { margin: 0.15rem 0 0; font-size: 0.85rem; color: var(--mute); }
+
+  .cnt {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--navy);
+    background: rgba(21, 87, 168, 0.09);
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.05rem; }
+
+  @media (max-width: 880px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 580px) {
+    .grid { grid-template-columns: 1fr; }
+    header, main, footer, .inst-strip { padding-left: 1rem; padding-right: 1rem; }
+  }
+
+  /* Tarjeta de cada curso */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    break-inside: avoid;
+  }
+
+  .card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(11, 59, 117, 0.1); }
+
+  .thumb {
+    position: relative;
+    height: 158px;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    color: #ffffff;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0.35)), var(--ac);
+  }
+
+  .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+
+  .thumb::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(9, 25, 47, 0.52) 0%, rgba(9, 25, 47, 0.05) 55%, rgba(9, 25, 47, 0.25) 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .thumb svg.fallback-ico {
+    width: 74px;
+    height: 74px;
+    position: relative;
+    z-index: 0;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* Portada personalizada Facebook + Instagram para Redes Sociales */
+  .social-banner {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(135deg, #1877f2 0%, #5b51d8 48%, #e1306c 82%, #fd1d1d 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.1rem;
+    padding-top: 1.2rem;
+  }
+
+  .social-pill {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    background: #ffffff;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  }
+
+  .thumb .n {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.7rem;
+    background: rgba(11, 59, 117, 0.88);
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 0.14rem 0.62rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    z-index: 3;
+    letter-spacing: 0.02em;
+  }
+
+  .thumb .age {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.7rem;
+    z-index: 3;
+    background: rgba(15, 23, 42, 0.82);
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 0.14rem 0.65rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+  }
+
+  .body { padding: 0.95rem; display: flex; flex-direction: column; flex: 1; gap: 0.45rem; }
+  .body h3 { margin: 0; font-size: 0.98rem; line-height: 1.3; color: var(--navy); }
+  .body p { margin: 0; font-size: 0.85rem; color: var(--mute); flex: 1; }
+
+  .extra {
+    display: inline-block;
+    width: fit-content;
+    font-size: 0.72rem;
+    color: var(--amber);
+    background: rgba(180, 95, 18, 0.1);
+    padding: 0.12rem 0.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    text-align: center;
+    background: var(--btn);
+    color: var(--btnink);
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 0.52rem 0.8rem;
+    font-size: 0.83rem;
+    font-weight: 600;
+    margin-top: 0.3rem;
+    transition: opacity 0.15s ease;
+  }
+
+  .btn:hover { opacity: 0.9; }
+
+  /* Ocultar botones en modo PDF / Impreso */
+  body.no-drive .btn,
+  body.pdf-exporting .btn,
+  body.no-drive .extcursos,
+  body.pdf-exporting .extcursos { display: none !important; }
+
+  /* Pie de página institucional */
+  footer {
+    background: var(--card);
+    border-top: 2px solid var(--line);
+    padding: 1.25rem 1.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.86rem;
+    color: var(--mute);
+  }
+
+  .foot-details { flex: 1 1 520px; line-height: 1.55; }
+  .foot-details strong { color: var(--navy); }
+
+  /* Estilos específicos para exportación a PDF e impresión */
+  body.pdf-exporting {
+    background: #ffffff !important;
+    color: #182334 !important;
+    --bg: #ffffff;
+    --sheet: #ffffff;
+    --card: #ffffff;
+    --line: #d6e0ec;
+    --ink: #182334;
+    --mute: #4f607a;
+    --navy: #0b3b75;
+    --blue: #1557a8;
+    --amber: #b45f12;
+  }
+
+  body.pdf-exporting .sheet {
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    width: 1000px !important;
+    max-width: 1000px !important;
+  }
+
+  body.pdf-exporting .grid { grid-template-columns: repeat(3, 1fr) !important; gap: 0.75rem !important; }
+  body.pdf-exporting .thumb { height: 130px !important; }
+
+  @media print {
+    @page { size: A4 portrait; margin: 8mm; }
+    body { background: #ffffff !important; color: #182334 !important; }
+    .bar, .pdf-tip { display: none !important; }
+    .sheet {
+      margin: 0 !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      max-width: none !important;
+    }
+    .grid { grid-template-columns: repeat(3, 1fr) !important; gap: 0.65rem !important; }
+    .btn, .extcursos { display: none !important; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sh { break-after: avoid; }
+  }
 </style>
 </head>
 <body>
-<div class="bar">
-  <div class="grp"><b>Lista</b><div class="seg" id="segList">
-    <button data-v="all" aria-pressed="true">18 cursos (completo)</button>
-    <button data-v="gestor" aria-pressed="false">16 cursos (lista oficial del Gestor)</button></div></div>
-  <div class="grp"><b>Público</b><div class="seg" id="segAge">
-    <button data-v="all" aria-pressed="true">Todos</button>
-    <button data-v="kids" aria-pressed="false">Niñez y juventud</button>
-    <button data-v="adults" aria-pressed="false">Jóvenes y adultos</button></div></div>
-</div>
 
-<div class="sheet">
-<header>
-  <div class="org">Puntos Digitales Gratuitos, Ministerio de Infraestructura y Tecnología (MIT) y CNT EP</div>
-  <h1>Oferta de cursos presenciales gratuitos</h1>
-  <p>Capacitación tecnológica con certificado oficial al aprobar. Cada curso tiene su material en Drive.</p>
-  <div class="facts"><span>100% gratuitos</span><span>Certificado al aprobar</span><span id="count">18 cursos</span></div>
-  <!-- BOTONES CLARO Y CISCO: cambia cada # por el enlace del curso -->
-  <div class="extcursos">
-    <a class="claro" href="https://aprendeconclaro.claro.com.ec/educacion-academica/" target="_blank" rel="noopener noreferrer">Curso de CLARO</a>
-    <a class="cisco" href="https://www.solytech.info/cursosgratis" target="_blank" rel="noopener noreferrer">Curso de CISCO</a>
-    <a class="prompters" href="https://dub.ai/en/omp/" target="_blank" rel="noopener noreferrer">ONE MILLION PROMPTERS</a>
+  <!-- Barra de controles interactivos -->
+  <div class="bar">
+    <div class="bar-filters">
+      <div class="grp">
+        <b>Lista</b>
+        <div class="seg" id="segList">
+          <button type="button" data-v="all" aria-pressed="true">18 cursos (completo)</button>
+          <button type="button" data-v="gestor" aria-pressed="false">16 cursos (Gestor)</button>
+        </div>
+      </div>
+
+      <div class="grp">
+        <b>Público</b>
+        <div class="seg" id="segAge">
+          <button type="button" data-v="all" aria-pressed="true">Todos</button>
+          <button type="button" data-v="kids" aria-pressed="false">Niñez y juventud</button>
+          <button type="button" data-v="adults" aria-pressed="false">Jóvenes y adultos</button>
+        </div>
+      </div>
+
+      <div class="grp">
+        <b>Vista</b>
+        <div class="seg" id="segMode">
+          <button type="button" data-v="web" aria-pressed="true">Web (con Drive)</button>
+          <button type="button" data-v="pdf" aria-pressed="false">Impreso (sin Drive)</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bar-actions">
+      <button type="button" class="action-btn" id="btnPrint">Descargar PDF</button>
+    </div>
   </div>
-</header>
-<main id="out"></main>
-<footer>
-  <strong>Cómo inscribirse:</strong> de forma presencial en tu Punto Digital Gratuito, con cédula de identidad. Más información en <strong>puntosdigitalesgratuitos.mit.gob.ec</strong>.
-</footer>
-</div>
 
-<script>
-/* ============================================================
-   ENLACES DE DRIVE: pega entre las comillas el enlace de cada curso.
-   Si una línea queda vacía (''), ese curso no muestra botón.
-   ============================================================ */
-const DRIVE = {
-  1:  'https://drive.google.com/file/d/1PDgAxBm2J9mgexFlSQW-eqKBEPIARj4v/view?usp=drive_link', /* TICs para Niñ@s */
-  2:  'https://drive.google.com/file/d/1uz7r3PIuiGKQrdKNJdJdTVW8CJ8h-JRN/view?usp=drive_link', /* Curso Básico de Robótica */
-  3:  'https://drive.google.com/drive/folders/15vKI9_1rVsucexl04XhYNRZb7E-qEi1n?usp=drive_link', /* Programa CreaTIC */
-  4:  'https://drive.google.com/file/d/1kjluQjaLVFkz2SPZ3YzC2tWXZAMw0tnN/view?usp=drive_link', /* Cuentos Digitales y Animación Básica */
-  5:  'https://drive.google.com/file/d/1O_lTUt056QgM74r2QPUHAgLnQR4DjdXR/view?usp=drive_link', /* Diseño Gráfico para Principiantes */
-  6:  'https://drive.google.com/file/d/1mbeg2Wxum7CPPQ2OwwVoyVi7RKLIxtG3/view?usp=drive_link', /* Redes Sociales */
-  7:  'https://drive.google.com/file/d/1ph5zj0Hm_3gXutUawL11nKdS1uxDxG6s/view?usp=drive_link', /* Herramientas TIC */
-  8:  'https://drive.google.com/file/d/1gYcSOLFX1s1k4WzT2ZQdATDm7II8N04L/view?usp=drive_link', /* Gobierno Electrónico */
-  9:  'https://drive.google.com/file/d/1nM8n34fsChndajmOXA7lpqjZ1EM30TAg/view?usp=drive_link', /* Ensamblaje y Mantenimiento de Computadoras */
-  10: 'https://drive.google.com/file/d/1ykZOuqrSV38JU9le5EGBGllG3SnbpzyR/view?usp=drive_link', /* Páginas Web Comunitarias */
-  11: 'https://drive.google.com/file/d/1nYlXvMFRr0UWTBqK1flZA1ptkVr_I1QD/view?usp=drive_link', /* Formador de Formadores */
-  12: 'https://drive.google.com/file/d/1d9F6sMv1tF7BP9FMHklVWbjnxApxKnhL/view?usp=drive_link', /* Atención al Cliente */
-  13: 'https://drive.google.com/file/d/1pyjby4QKoWEsa5Arnp-QgnOy4vXNaf0w/view?usp=drive_link', /* TIC Emprendimiento */
-  14: 'https://drive.google.com/file/d/1tTd-9JUEfkdkEm_81-InJR7FfXkrBv6I/view?usp=drive_link', /* Microempresario Digital */
-  15: 'https://drive.google.com/file/d/1WndiB_TjnuBOqKpJlaapcAb_JykJ4Yad/view?usp=drive_link', /* TIC Negocios MIPYMES */
-  16: 'https://drive.google.com/drive/folders/1sJ3C2ACb5J42c3nwZrhLC6Ycr2VwDC0A?usp=drive_link', /* TIC Artesanos */
-  17: 'https://drive.google.com/file/d/1HkhLJiRSWo_LXOYkywlGS8mzU-MsVy3T/view?usp=drive_link', /* TIC Agricultura */
-  18: 'https://drive.google.com/file/d/1FbgYTcx58LohAIiNxTgr2KLmWFub61Y6/view?usp=drive_link'  /* TIC Turismo */
-};
+  <!-- Aviso no intrusivo -->
+  <div class="pdf-tip" id="pdfTip" hidden>
+    <span id="pdfTipMsg">Listo.</span>
+    <button type="button" id="closeTip">Entendido</button>
+  </div>
 
-/* Fotografías temáticas para cada uno de los 18 cursos */
-const IMAGES = {
-  1:  ['https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=TICs+para+Nin@s'],
-  2:  ['https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Robotica+Basica'],
-  3:  ['https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Programa+CreaTIC'],
-  4:  ['https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Cuentos+Digitales'],
-  5:  ['https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Diseno+Grafico'],
-  6:  ['https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/0f8a65/ffffff?text=Redes+Sociales'],
-  7:  ['https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Herramientas+TIC'],
-  8:  ['https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Gobierno+Electronico'],
-  9:  ['https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Ensamblaje+PC'],
-  10: ['https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Paginas+Web'],
-  11: ['https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Formador+de+Formadores'],
-  12: ['https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/1557a8/ffffff?text=Atencion+al+Cliente'],
-  13: ['https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Emprendimiento'],
-  14: ['https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=Microempresario+Digital'],
-  15: ['https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+MIPYMES'],
-  16: ['https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Artesanos'],
-  17: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Agricultura'],
-  18: ['https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80', 'https://placehold.co/640x360/c26b18/ffffff?text=TIC+Turismo']
-};
+  <!-- Hoja del Catálogo -->
+  <div class="sheet" id="sheet">
 
-const SECTIONS = [
- {t:'Sección 1: Niñas, niños y creatividad digital', s:'Alfabetización temprana, robótica, expresión creativa y uso seguro de redes', ac:'#0f8a65', c:[
-  [1,'TICs para Niñ@s','+5 años',1,1,'Promueve un uso responsable y seguro de las TIC para niñas y niños a través de propuestas divertidas y didácticas.'],
-  [2,'Curso Básico de Robótica','+8 años',1,1,'Introduce a las niñas y niños en el uso de la robótica y la electrónica, acercándolos al desarrollo de pequeños proyectos.'],
-  [3,'Programa CreaTIC','+8 años',1,1,'Desarrolla capacidades y habilidades en el uso de las TIC en niñas y niños para que desarrollen su potencial y mejoren su calidad de vida.'],
-  [4,'Creación de Cuentos Digitales y Animación Básica','+8 años',1,0,'Enfoque en storytelling y uso de herramientas para crear historias digitales o animaciones simples, fomentando la creatividad y narración.'],
-  [5,'Habilidades de Diseño Gráfico para Principiantes','+12 años',1,0,'Introducción al diseño gráfico básico con aplicaciones gratuitas, enseñando a crear gráficos simples y atractivos para proyectos escolares o iniciativas locales.'],
-  [6,'Redes Sociales','+8 años',1,1,'Orienta, guía y promueve el uso eficiente de las TIC, contribuyendo a una cultura de responsabilidad digital en redes sociales.']]},
- {t:'Sección 2: Habilidades digitales y tecnología', s:'Alfabetización digital, gobierno electrónico, mantenimiento técnico y desarrollo web', ac:'#1557a8', c:[
-  [7,'Herramientas TIC','+16 años',0,1,'Impulsa las TIC para alfabetizar digitalmente con capacidades y habilidades de desarrollo a la ciudadanía.'],
-  [8,'Herramientas de Gobierno Electrónico','+16 años',0,1,'Fomenta la interacción entre la ciudadanía y el Estado mediante el uso práctico de trámites y plataformas de gobierno electrónico.'],
-  [9,'Ensamblaje y Mantenimiento de Computadoras','+16 años',0,1,'Desarrolla habilidades y conocimientos sobre los componentes de las computadoras, así como su ensamblaje y mantenimiento preventivo.'],
-  [10,'Diseño de Páginas Web Comunitarias','+16 años',0,1,'Desarrolla conocimientos prácticos sobre el diseño, edición y creación de páginas web para proyectos comunitarios.'],
-  [11,'Formador de Formadores','+18 años',0,1,'Impulsa el uso adecuado de las TIC para alfabetizar y desarrollar las capacidades y habilidades digitales de la población.'],
-  [12,'Atención al Cliente','+16 años',0,1,'Da a conocer los protocolos correctos de atención al cliente en sus diferentes modalidades presenciales y digitales.']]},
- {t:'Sección 3: Emprendimiento y sectores productivos', s:'Impulso digital para emprendedores, MIPYMES, artesanos, agricultura y turismo local', ac:'#b45f12', c:[
-  [13,'TIC Emprendimiento','+16 años',0,1,'Contribuye a dinamizar la economía de las comunidades y organizaciones sociales a través del emprendimiento digital.'],
-  [14,'Microempresario Digital','+16 años',0,1,'Fortalece los mecanismos y herramientas digitales para incorporar nuevas ideas en la matriz productiva del país.'],
-  [15,'TIC Negocios MIPYMES','+18 años',0,1,'Potencia la productividad de las micro, pequeñas y medianas empresas mediante competencias de gestión y promoción digital.'],
-  [16,'TIC Artesanos','+16 años',0,1,'Potencia la productividad y fortalece el sector artesanal mediante el uso eficiente de herramientas digitales y promoción en línea.'],
-  [17,'TIC Agricultura','+16 años',0,1,'Fortalece la productividad agropecuaria en la ciudadanía a través del uso eficiente de las TIC y recursos digitales para el campo.'],
-  [18,'TIC Turismo','+16 años',0,1,'Fomenta el uso adecuado y responsable de la información y promoción turística mediante herramientas digitales.']]}
-];
+    <!-- Franja de Logos Institucionales -->
+    <div class="inst-strip">
+      <div class="inst-logos">
+        <!-- 1. El Nuevo Ecuador - Ministerio de Infraestructura y Tecnología -->
+        <div class="official-logo" aria-label="El Nuevo Ecuador - Ministerio de Infraestructura y Tecnología">
+          <svg width="295" height="64" viewBox="0 0 368 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+            <rect width="368" height="80" rx="10" fill="#25278C"></rect>
+            <text x="135" y="27" text-anchor="end" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" font-style="italic" letter-spacing="0.2">EL NUEVO</text>
+            <text x="16" y="55" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="900" font-style="italic" letter-spacing="-0.6">ECUADOR</text>
+            <path d="M148 22C149 19 152 18 155 18H161L152 57C151 60 148 61 145 61H139L148 22Z" fill="#FDB913"></path>
+            <path d="M164 22C165 19 168 18 171 18H177L168 57C167 60 164 61 161 61H155L164 22Z" fill="#FFFFFF"></path>
+            <path d="M180 22C181 19 184 18 187 18H193L184 57C183 60 180 61 177 61H171L180 22Z" fill="#ED1C24"></path>
+            <text x="202" y="37" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">Ministerio de Infraestructura</text>
+            <text x="202" y="54" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="600">y Tecnología</text>
+          </svg>
+        </div>
 
-const st={list:'all',age:'all'};
-const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-function render(){
-  let total=0,h='';
-  SECTIONS.forEach(sec=>{
-    const cs=sec.c.filter(c=>!(st.list==='gestor'&&!c[4])&&!(st.age==='kids'&&!c[3])&&!(st.age==='adults'&&c[3]));
-    if(!cs.length)return; total+=cs.length;
-    h+='<section style="--ac:'+sec.ac+'"><div class="sh"><div><h2>'+esc(sec.t)+'</h2><p>'+esc(sec.s)+'</p></div><span class="cnt">'+cs.length+(cs.length===1?' curso':' cursos')+'</span></div><div class="grid">'+
-    cs.map(c=>{
-      const u=(DRIVE[c[0]]||'').trim();
-      const [imgUrl, fallbackUrl] = IMAGES[c[0]];
-      return '<article class="card"><div class="thumb"><span class="n">Curso '+c[0]+'</span><span class="age">'+esc(c[2])+'</span><img src="'+esc(imgUrl)+'" alt="'+esc(c[1])+'" loading="lazy" onerror="this.onerror=null;this.src=\''+esc(fallbackUrl)+'\';"></div><div class="body"><h3>'+esc(c[1])+'</h3>'+(c[4]?'':'<span class="extra">Curso adicional (fuera de la lista del Gestor)</span>')+'<p>'+esc(c[5])+'</p>'+(u?'<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>':'')+'</div></article>';
-    }).join('')+'</div></section>';
-  });
-  document.getElementById('out').innerHTML=h||'<p>No hay cursos con este filtro. Cambia la lista o el público.</p>';
-  document.getElementById('count').textContent=total+(total===1?' curso':' cursos');
-}
-function wire(id,key){
-  const seg=document.getElementById(id);
-  seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-    st[key]=b.dataset.v;seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
-}
-wire('segList','list');wire('segAge','age');render();
-</script>
+        <!-- 2. Puntos Digitales Gratuitos -->
+        <div class="official-logo" aria-label="Puntos Digitales Gratuitos">
+          <svg width="175" height="62" viewBox="0 0 190 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+            <text x="12" y="45" fill="#19237E" font-family="'Segoe UI', Arial, sans-serif" font-size="42" font-weight="900" font-style="italic" letter-spacing="-2.2">Punt</text>
+            <ellipse cx="117" cy="34" rx="10" ry="10.8" stroke="#19237E" stroke-width="6.8"></ellipse>
+            <text x="131.5" y="45" fill="#19237E" font-family="'Segoe UI', Arial, sans-serif" font-size="42" font-weight="900" font-style="italic" letter-spacing="-1">s</text>
+            <path d="M119 29L115 11L120 14.5L123.5 7.5L128 9.5L124.5 16.5L130.5 17L119 29Z" fill="#FFFFFF" stroke="#19237E" stroke-width="2.4" stroke-linejoin="round"></path>
+            <text x="13" y="62" fill="#64748B" font-family="'Segoe UI', Arial, sans-serif" font-size="10.2" font-weight="600" letter-spacing="0.2">DIGITALES • GRATUITOS</text>
+            <polygon points="134,53 145,53 142,63 131,63" fill="#FFDD00"></polygon>
+            <polygon points="148,53 159,53 156,63 145,63" fill="#19237E"></polygon>
+            <polygon points="162,53 173,53 170,63 159,63" fill="#ED1C24"></polygon>
+          </svg>
+        </div>
+
+        <!-- 3. CNT EP -->
+        <div class="official-logo" aria-label="CNT EP">
+          <svg width="64" height="64" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+            <rect width="80" height="80" rx="14" fill="#199BE2"></rect>
+            <path d="M27.5 36.5C28.8 33.5 26.2 30.8 22.4 30.8C16.2 30.8 11.5 37.4 11.5 44.8C11.5 50.5 15.2 54.2 20.6 54.2C24.8 54.2 28.4 51.8 31.2 48.2L34.4 42.2L32.4 53.5H37.8L39.5 45.2C40.4 41.2 42.6 39.2 44.5 39.2C45.9 39.2 46.6 40.3 46.1 42.5L44.6 49.2C43.9 52.4 45.7 54.3 48.8 54.3C51.6 54.3 54.2 52.5 56.4 49.6" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M60.2 28.5L55.6 48.8C54.9 52.1 56.8 54.2 59.9 54.2C62.7 54.2 65.5 52.4 67.8 49.5" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M51.5 36.2L65.2 34.4" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"></path>
+            <path d="M69.5 22C72.8 22 75.5 24.5 75.5 27.6C75.5 30.3 73.4 32.5 70.6 33L67.8 35.6L68.5 32.6C65.7 32.1 63.5 30 63.5 27.6C63.5 24.5 66.2 22 69.5 22Z" fill="#FFFFFF"></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Encabezado Principal -->
+    <header>
+      <div class="head-text">
+        <div class="org">Puntos Digitales Gratuitos • Ministerio de Infraestructura y Tecnología (MIT) • CNT EP</div>
+        <h1>Oferta de Cursos Presenciales Gratuitos</h1>
+        <p>Capacitación tecnológica gratuita para niñas, niños, jóvenes y adultos, con certificado oficial al aprobar cada módulo.</p>
+        <div class="facts">
+          <span>100% Gratuitos</span>
+          <span>Certificado oficial</span>
+          <span>Material en Drive</span>
+          <span id="count">18 cursos</span>
+        </div>
+        <!-- BOTONES: cambia cada # por el enlace del curso -->
+        <div class="extcursos">
+          <a class="claro" href="https://aprendeconclaro.claro.com.ec/educacion-academica/" target="_blank" rel="noopener noreferrer">Curso de CLARO</a>
+          <a class="cisco" href="https://www.solytech.info/cursosgratis" target="_blank" rel="noopener noreferrer">Curso de CISCO</a>
+          <a class="prompters" href="https://dub.ai/en/omp/" target="_blank" rel="noopener noreferrer">ONE MILLION PROMPTERS</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Catálogo de Cursos (3 por fila) -->
+    <main id="out">
+
+      <!-- SECCIÓN 1 -->
+      <section style="--ac:#0f8a65">
+        <div class="sh">
+          <div>
+            <h2>Sección 1: Niñas, niños y creatividad digital</h2>
+            <p>Alfabetización temprana, robótica, expresión creativa y uso responsable de redes sociales</p>
+          </div>
+          <span class="cnt">6 cursos</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-gestor="1" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 1</span>
+              <span class="age">+5 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="8" width="36" height="48" rx="5"></rect><circle cx="26" cy="26" r="2"></circle><circle cx="38" cy="26" r="2"></circle><path d="M24 38q8 8 16 0"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="TICs para Niñ@s" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TICs para Niñ@s</h3>
+              <p>Promueve un uso responsable y seguro de las TIC para niñas y niños a través de propuestas divertidas y didácticas.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1PDgAxBm2J9mgexFlSQW-eqKBEPIARj4v/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 2</span>
+              <span class="age">+8 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="22" width="32" height="26" rx="5"></rect><path d="M32 22V13"></path><circle cx="32" cy="10" r="3"></circle><circle cx="25" cy="35" r="3"></circle><circle cx="39" cy="35" r="3"></circle><path d="M26 43h12"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1561557944-6e7860d1a7eb?auto=format&fit=crop&w=700&q=80" alt="Curso Básico de Robótica" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Curso Básico de Robótica</h3>
+              <p>Introduce a las niñas y niños en el uso de la robótica y la electrónica, acercándolos al desarrollo de pequeños proyectos.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1uz7r3PIuiGKQrdKNJdJdTVW8CJ8h-JRN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 3</span>
+              <span class="age">+8 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8a15 15 0 0 0-8 27v7h16v-7a15 15 0 0 0-8-27z"></path><path d="M26 48h12M28 54h8"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=80" alt="Programa CreaTIC" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Programa CreaTIC</h3>
+              <p>Desarrolla capacidades y habilidades en el uso de las TIC en niñas y niños para que desarrollen su potencial y mejoren su calidad de vida.</p>
+              <a class="btn" href="https://drive.google.com/drive/folders/15vKI9_1rVsucexl04XhYNRZb7E-qEi1n?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="0" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 4</span>
+              <span class="age">+8 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 16c8-3 16-2 24 4 8-6 16-7 24-4v34c-8-3-16-2-24 4-8-6-16-7-24-4z"></path><path d="M32 20v34"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="Creación de Cuentos Digitales y Animación Básica" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Creación de Cuentos Digitales y Animación Básica</h3>
+              <span class="extra">Curso adicional (fuera de la lista del Gestor)</span>
+              <p>Enfoque en storytelling y uso de herramientas para crear historias digitales o animaciones simples, fomentando la creatividad y narración.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1kjluQjaLVFkz2SPZ3YzC2tWXZAMw0tnN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="0" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 5</span>
+              <span class="age">+12 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8C18 8 8 18 8 30s9 22 20 22c4 0 5-3 3-6s0-6 4-6h8c8 0 13-4 13-10C56 17 46 8 32 8z"></path><circle cx="22" cy="28" r="3"></circle><circle cx="32" cy="19" r="3"></circle></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=80" alt="Habilidades de Diseño Gráfico para Principiantes" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Habilidades de Diseño Gráfico para Principiantes</h3>
+              <span class="extra">Curso adicional (fuera de la lista del Gestor)</span>
+              <p>Introducción al diseño gráfico básico con aplicaciones gratuitas, enseñando a crear gráficos simples y atractivos para proyectos escolares o iniciativas locales.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1O_lTUt056QgM74r2QPUHAgLnQR4DjdXR/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="1">
+            <div class="thumb">
+              <span class="n">Curso 6</span>
+              <span class="age">+8 años</span>
+              <div class="social-banner" aria-label="Logotipos de Facebook e Instagram">
+                <div class="social-pill" title="Facebook">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true">
+                    <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
+                  </svg>
+                </div>
+                <div class="social-pill" title="Instagram">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="igGrad" x1="2" y1="22" x2="22" y2="2" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#f09433"></stop>
+                        <stop offset="25%" stop-color="#e6683c"></stop>
+                        <stop offset="50%" stop-color="#dc2743"></stop>
+                        <stop offset="75%" stop-color="#cc2366"></stop>
+                        <stop offset="100%" stop-color="#bc1888"></stop>
+                      </linearGradient>
+                    </defs>
+                    <rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#igGrad)" stroke-width="2.3"></rect>
+                    <circle cx="12" cy="12" r="4.5" stroke="url(#igGrad)" stroke-width="2.3"></circle>
+                    <circle cx="17.5" cy="6.5" r="1.3" fill="#cc2366"></circle>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <h3>Redes Sociales</h3>
+              <p>Orienta, guía y promueve el uso eficiente de las TIC, contribuyendo a una cultura de responsabilidad digital en redes sociales.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1mbeg2Wxum7CPPQ2OwwVoyVi7RKLIxtG3/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2 -->
+      <section style="--ac:#1557a8">
+        <div class="sh">
+          <div>
+            <h2>Sección 2: Habilidades digitales y tecnología</h2>
+            <p>Alfabetización digital, gobierno electrónico, mantenimiento técnico y desarrollo web</p>
+          </div>
+          <span class="cnt">6 cursos</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 7</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="14" width="40" height="28" rx="3"></rect><path d="M6 48h52M24 54h16"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80" alt="Herramientas TIC" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Herramientas TIC</h3>
+              <p>Impulsa las TIC para alfabetizar digitalmente con capacidades y habilidades de desarrollo a la ciudadanía.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1ph5zj0Hm_3gXutUawL11nKdS1uxDxG6s/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 8</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 24L32 10l24 14z"></path><path d="M16 28v20M27 28v20M37 28v20M48 28v20M10 52h44"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" alt="Herramientas de Gobierno Electrónico" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Herramientas de Gobierno Electrónico</h3>
+              <p>Fomenta la interacción entre la ciudadanía y el Estado mediante el uso práctico de trámites y plataformas de gobierno electrónico.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1gYcSOLFX1s1k4WzT2ZQdATDm7II8N04L/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 9</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="20" width="24" height="24" rx="2"></rect><path d="M28 12v8M36 12v8M28 44v8M36 44v8M12 28h8M12 36h8M44 28h8M44 36h8"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=80" alt="Ensamblaje y Mantenimiento de Computadoras" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Ensamblaje y Mantenimiento de Computadoras</h3>
+              <p>Desarrolla habilidades y conocimientos sobre los componentes de las computadoras, así como su ensamblaje y mantenimiento preventivo.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1nM8n34fsChndajmOXA7lpqjZ1EM30TAg/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 10</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="4"></rect><path d="M8 22h48"></path><circle cx="32" cy="38" r="9"></circle></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=700&q=80" alt="Diseño de Páginas Web Comunitarias" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Diseño de Páginas Web Comunitarias</h3>
+              <p>Desarrolla conocimientos prácticos sobre el diseño, edición y creación de páginas web para proyectos comunitarios.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1ykZOuqrSV38JU9le5EGBGllG3SnbpzyR/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 11</span>
+              <span class="age">+18 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="18" r="8"></circle><path d="M16 56c0-13 7-21 16-21s16 8 16 21"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="Formador de Formadores" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Formador de Formadores</h3>
+              <p>Impulsa el uso adecuado de las TIC para alfabetizar y desarrollar las capacidades y habilidades digitales de la población.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1nYlXvMFRr0UWTBqK1flZA1ptkVr_I1QD/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 12</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 36v-6a18 18 0 0 1 36 0v6"></path><rect x="8" y="34" width="8" height="14" rx="3"></rect><rect x="48" y="34" width="8" height="14" rx="3"></rect></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=700&q=80" alt="Atención al Cliente" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Atención al Cliente</h3>
+              <p>Da a conocer los protocolos correctos de atención al cliente en sus diferentes modalidades presenciales y digitales.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1d9F6sMv1tF7BP9FMHklVWbjnxApxKnhL/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3 -->
+      <section style="--ac:#b45f12">
+        <div class="sh">
+          <div>
+            <h2>Sección 3: Emprendimiento y sectores productivos</h2>
+            <p>Impulso digital para emprendedores, MIPYMES, artesanos, agricultura y turismo local</p>
+          </div>
+          <span class="cnt">6 cursos</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 13</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c10 8 12 22 8 34H24C20 28 22 14 32 6z"></path><circle cx="32" cy="24" r="4"></circle></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80" alt="TIC Emprendimiento" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TIC Emprendimiento</h3>
+              <p>Contribuye a dinamizar la economía de las comunidades y organizaciones sociales a través del emprendimiento digital.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1pyjby4QKoWEsa5Arnp-QgnOy4vXNaf0w/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 14</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22l4-12h40l4 12z"></path><path d="M12 22v30h40V22M26 52V38h12v14"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=80" alt="Microempresario Digital" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>Microempresario Digital</h3>
+              <p>Fortalece los mecanismos y herramientas digitales para incorporar nuevas ideas en la matriz productiva del país.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1tTd-9JUEfkdkEm_81-InJR7FfXkrBv6I/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 15</span>
+              <span class="age">+18 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 54h48"></path><rect x="13" y="38" width="9" height="16"></rect><rect x="27" y="28" width="9" height="26"></rect><rect x="41" y="14" width="9" height="40"></rect></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="TIC Negocios MIPYMES" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TIC Negocios MIPYMES</h3>
+              <p>Potencia la productividad de las micro, pequeñas y medianas empresas mediante competencias de gestión y promoción digital.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1WndiB_TjnuBOqKpJlaapcAb_JykJ4Yad/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 16</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M24 8h16M26 8v8c-10 6-12 16-12 24 0 10 8 14 18 14s18-4 18-14c0-8-2-18-12-24V8"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=80" alt="TIC Artesanos" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TIC Artesanos</h3>
+              <p>Potencia la productividad y fortalece el sector artesanal mediante el uso eficiente de herramientas digitales y promoción en línea.</p>
+              <a class="btn" href="https://drive.google.com/drive/folders/1sJ3C2ACb5J42c3nwZrhLC6Ycr2VwDC0A?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 17</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 56V28"></path><path d="M32 38c-14 0-18-10-18-18 12 0 18 6 18 18z"></path><path d="M32 30c0-10 6-16 18-16 0 10-6 16-18 16z"></path></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80" alt="TIC Agricultura" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TIC Agricultura</h3>
+              <p>Fortalece la productividad agropecuaria en la ciudadanía a través del uso eficiente de las TIC y recursos digitales para el campo.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1HkhLJiRSWo_LXOYkywlGS8mzU-MsVy3T/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+
+          <article class="card" data-gestor="1" data-kids="0">
+            <div class="thumb">
+              <span class="n">Curso 18</span>
+              <span class="age">+16 años</span>
+              <svg class="fallback-ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 58C18 42 14 34 14 26a18 18 0 0 1 36 0c0 8-4 16-18 32z"></path><circle cx="32" cy="26" r="7"></circle></svg>
+              <img crossorigin="anonymous" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=80" alt="TIC Turismo" onerror="this.style.display='none'">
+            </div>
+            <div class="body">
+              <h3>TIC Turismo</h3>
+              <p>Fomenta el uso adecuado y responsable de la información y promoción turística mediante herramientas digitales.</p>
+              <a class="btn" href="https://drive.google.com/file/d/1FbgYTcx58LohAIiNxTgr2KLmWFub61Y6/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Abrir material en Drive</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Pie de página institucional -->
+    <footer>
+      <div class="foot-details">
+        <strong>Inscripciones presenciales y gratuitas:</strong> Acércate a tu <strong>Punto Digital Gratuito (PDG)</strong> más cercano con tu cédula de identidad.<br>
+        Portal oficial: <strong>puntosdigitalesgratuitos.mit.gob.ec</strong> • Ministerio de Infraestructura y Tecnología (MIT) y CNT EP.
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Librería para generación directa de PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js" crossorigin="anonymous"></script>
+  <script>
+    // Estado de filtros y numeración correlativa sin saltos
+    const st = { list: 'all', age: 'all', mode: 'web' };
+
+    function applyFilters() {
+      document.body.classList.toggle('no-drive', st.mode === 'pdf');
+
+      let totalVisible = 0;
+      let courseNumber = 1;
+      const sections = document.querySelectorAll('#out section');
+
+      sections.forEach(sec => {
+        let sectionVisible = 0;
+        const cards = sec.querySelectorAll('.card');
+
+        cards.forEach(card => {
+          const isGestor = card.dataset.gestor === '1';
+          const isKids = card.dataset.kids === '1';
+
+          const matchList = st.list === 'all' || isGestor;
+          const matchAge =
+            st.age === 'all' ||
+            (st.age === 'kids' && isKids) ||
+            (st.age === 'adults' && !isKids);
+
+          const visible = matchList && matchAge;
+          card.style.display = visible ? '' : 'none';
+
+          if (visible) {
+            const numBadge = card.querySelector('.n');
+            if (numBadge) {
+              numBadge.textContent = 'Curso ' + courseNumber;
+            }
+            courseNumber++;
+            sectionVisible++;
+            totalVisible++;
+          }
+        });
+
+        sec.style.display = sectionVisible > 0 ? '' : 'none';
+        const cntBadge = sec.querySelector('.cnt');
+        if (cntBadge) {
+          cntBadge.textContent = sectionVisible + (sectionVisible === 1 ? ' curso' : ' cursos');
+        }
+      });
+
+      const totalBadge = document.getElementById('count');
+      if (totalBadge) {
+        totalBadge.textContent = totalVisible + (totalVisible === 1 ? ' curso' : ' cursos');
+      }
+    }
+
+    function wire(id, key) {
+      const seg = document.getElementById(id);
+      if (!seg) return;
+      seg.addEventListener('click', e => {
+        const btn = e.target.closest('button');
+        if (!btn) return;
+        st[key] = btn.dataset.v;
+        seg.querySelectorAll('button').forEach(b => {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        applyFilters();
+      });
+    }
+
+    // Descarga directa de PDF sin botones de Drive
+    document.getElementById('btnPrint').addEventListener('click', async () => {
+      const btn = document.getElementById('btnPrint');
+      const sheet = document.getElementById('sheet');
+      const tip = document.getElementById('pdfTip');
+      const tipMsg = document.getElementById('pdfTipMsg');
+
+      if (typeof html2pdf === 'undefined') {
+        tipMsg.innerHTML = '<strong>Aviso:</strong> presiona <b>Ctrl + P</b> y elige <b>Guardar como PDF</b>.';
+        tip.hidden = false;
+        window.print();
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Generando PDF...';
+      document.body.classList.add('pdf-exporting');
+
+      try {
+        await html2pdf().set({
+          margin: [6, 6, 6, 6],
+          filename: 'Catalogo_Cursos_Presenciales_PDG.pdf',
+          image: { type: 'jpeg', quality: 0.94 },
+          html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff', scrollY: 0 },
+          jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+          pagebreak: { mode: ['css', 'legacy'], avoid: ['.card', '.sh', 'footer'] }
+        }).from(sheet).save();
+
+        tipMsg.innerHTML = '<strong>¡PDF descargado!</strong> Revisa tu carpeta de <b>Descargas</b> (archivo <b>Catalogo_Cursos_Presenciales_PDG.pdf</b>).';
+        tip.hidden = false;
+      } catch (err) {
+        tipMsg.innerHTML = '<strong>Aviso:</strong> si no inició la descarga automática, presiona <b>Ctrl + P</b> y selecciona <b>Guardar como PDF</b>.';
+        tip.hidden = false;
+        window.print();
+      } finally {
+        document.body.classList.remove('pdf-exporting');
+        btn.disabled = false;
+        btn.textContent = 'Descargar PDF';
+      }
+    });
+
+    document.getElementById('closeTip').addEventListener('click', () => {
+      document.getElementById('pdfTip').hidden = true;
+    });
+
+    // Inicializar controles y numeración
+    wire('segList', 'list');
+    wire('segAge', 'age');
+    wire('segMode', 'mode');
+    applyFilters();
+  </script>
 </body>
 </html>
